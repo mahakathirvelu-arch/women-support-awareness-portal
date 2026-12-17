@@ -239,3 +239,28 @@ td {
     padding: 18px;
   }
 }
+.page-heading {
+  padding: 22px 8px;
+  text-align: center;
+}
+
+.page-heading h1 {
+  margin: 8px 0;
+}
+
+.page-heading > p:last-child {
+  color: #776a79;
+}
+.details-card {
+  max-width: 760px;
+  margin: 24px auto;
+  padding: 30px;
+  border: 1px solid #f0dce7;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #fffafd, #f7f1ff);
+  line-height: 1.7;
+}
+
+.details-card h1 {
+  margin-top: 0;
+}

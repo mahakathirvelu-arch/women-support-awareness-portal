@@ -30,8 +30,20 @@ function Resources() {
 
   return (
     <main>
-      <Link to="/">Home</Link>
-      <h1>Resources</h1>
+      
+      <nav className="top-nav">
+  <Link className="brand" to="/">HerSupport</Link>
+  <div>
+    <Link to="/resources">Resources</Link>
+    <Link to="/admin/login">Admin</Link>
+  </div>
+</nav>
+
+<section className="page-heading">
+  <p className="eyebrow">YOUR GUIDE TO SUPPORT</p>
+  <h1>Explore resources</h1>
+  <p>Browse trusted information by title or category.</p>
+</section>
 
       <label>
         Search by title:{" "}

@@ -21,8 +21,13 @@ function ResourceDetails() {
 
   return (
     <main>
-      <Link to="/resources">Back to resources</Link>
-
+     <nav className="top-nav">
+  <Link className="brand" to="/">HerSupport</Link>
+  <div>
+    <Link to="/resources">All resources</Link>
+    <Link to="/admin/login">Admin</Link>
+  </div>
+</nav>
       {loading && <p>Loading...</p>}
       {error && <p role="alert">{error}</p>}
 
