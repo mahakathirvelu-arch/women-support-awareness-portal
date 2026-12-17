@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import API_BASE_URL from "../api";
 
 function ResourceDetails() {
   const { id } = useParams();
@@ -8,7 +9,7 @@ function ResourceDetails() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch(`http://localhost:5000/api/resources/${id}`)
+    fetch(API_BASE_URL + "/api/resources/" + id)
       .then((response) => {
         if (!response.ok) throw new Error("Resource kidaikkala");
         return response.json();

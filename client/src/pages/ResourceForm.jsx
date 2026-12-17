@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
+import API_BASE_URL from "../api";
 
-const API = "http://localhost:5000/api/resources";
+const API = API_BASE_URL + "/api/resources";
 
 function ResourceForm() {
   const navigate = useNavigate();

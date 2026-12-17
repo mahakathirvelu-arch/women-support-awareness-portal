@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-
-const API = "http://localhost:5000/api/resources";
+import API_BASE_URL from "../api";
+const API = API_BASE_URL + "/api/resources";
 
 function AdminDashboard() {
   const navigate = useNavigate();

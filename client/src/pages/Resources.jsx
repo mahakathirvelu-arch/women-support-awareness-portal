@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
+import API_BASE_URL from "../api";
 
 function Resources() {
   const [resources, setResources] = useState([]);
@@ -11,7 +12,7 @@ function Resources() {
   const search = searchParams.get("search") || "";
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/resources")
+    fetch(API_BASE_URL + "/api/resources")
       .then((response) => {
         if (!response.ok) throw new Error("Resources load aagala");
         return response.json();
