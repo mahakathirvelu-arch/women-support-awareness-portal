@@ -1,0 +1,52 @@
+import { useEffect, useState } from "react";
+import { Link, useParams } from "react-router-dom";
+
+function ResourceDetails() {
+  const { id } = useParams();
+  const [resource, setResource] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    fetch(`http://localhost:5000/api/resources/${id}`)
+      .then((response) => {
+        if (!response.ok) throw new Error("Resource kidaikkala");
+        return response.json();
+      })
+      .then(setResource)
+      .catch((err) => setError(err.message))
+      .finally(() => setLoading(false));
+  }, [id]);
+
+  return (
+    <main>
+      <Link to="/resources">Back to resources</Link>
+
+      {loading && <p>Loading...</p>}
+      {error && <p role="alert">{error}</p>}
+
+      {resource && (
+        <>
+          <h1>{resource.title}</h1>
+          <p>Category: {resource.category}</p>
+          <p>{resource.description}</p>
+
+          {resource.contactNumber && (
+            <p>Contact: {resource.contactNumber}</p>
+          )}
+
+          {resource.websiteLink && (
+            <p>
+              Website:{" "}
+              <a href={resource.websiteLink} target="_blank" rel="noreferrer">
+                {resource.websiteLink}
+              </a>
+            </p>
+          )}
+        </>
+      )}
+    </main>
+  );
+}
+
+export default ResourceDetails;
