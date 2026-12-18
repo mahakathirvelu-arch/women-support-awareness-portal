@@ -264,3 +264,44 @@ td {
 .details-card h1 {
   margin-top: 0;
 }
+body {
+  background: linear-gradient(135deg, #fff3f8, #f1ebff);
+  color: #392344;
+}
+
+header, nav {
+  background: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid #f0d8e8;
+}
+
+a {
+  color: #a43773;
+}
+
+button, [type="submit"] {
+  background: linear-gradient(135deg, #c0447b, #7952b5);
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover, [type="submit"]:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+input, select, textarea {
+  border: 1px solid #dfc5e8;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+article, [class*="card"] {
+  background: linear-gradient(145deg, #fff, #fff7fc);
+  border: 1px solid #f0d9eb;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(111, 65, 120, 0.1);
+}
