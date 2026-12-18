@@ -61,7 +61,7 @@ function AdminDashboard() {
       {error && <p role="alert">{error}</p>}
 
       {resources.length === 0 ? (
-        <p>Resources innum add pannala.</p>
+        <p>Start building your support library by adding a helpful resource for visitors.</p>
       ) : (
         <table>
           <thead>
